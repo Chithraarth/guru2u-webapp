@@ -1,0 +1,13 @@
+{
+  "name": "Guru 2 u",
+  "short_name": "Guru 2 u",
+  "description": "Read anyone from their face, palm, voice or birth date.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFF6F8",
+  "theme_color": "#FFF6F8",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
