@@ -18,3 +18,6 @@ npm-debug.log*
 
 # OS
 .DS_Store
+
+# prerender build step (scripts/prerender.mjs)
+/dist-ssr/
